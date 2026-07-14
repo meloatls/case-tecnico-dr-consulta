@@ -1,0 +1,14 @@
+# Ambientes Virtuais
+venv/
+env/
+.env
+
+# Jupyter e Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Dados (Evitar subir os raw data pesados)
+dados/
+*.csv
+*.parquet
